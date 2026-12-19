@@ -1,0 +1,10 @@
+{
+  "Type": "com.apple.configuration.softwareupdate.settings",
+  "Identifier": "org.stayonsequoia.softwareupdate.major-upgrade-deferral",
+  "ServerToken": "1",
+  "Payload": {
+    "Deferrals": {
+      "MajorPeriodInDays": 90
+    }
+  }
+}

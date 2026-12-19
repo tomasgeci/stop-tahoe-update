@@ -10,16 +10,10 @@
       <key>PayloadIdentifier</key><string>org.stayonsequoia.restrictions</string>
       <key>PayloadUUID</key><string>PAYLOAD-UUID</string>
       <key>PayloadEnabled</key><true/>
-      <key>PayloadDisplayName</key><string>Software Update Deferrals</string>
+      <key>PayloadDisplayName</key><string>Major macOS Upgrade Deferral</string>
 
-      <!-- Major upgrade deferral -->
       <key>forceDelayedMajorSoftwareUpdates</key><true/>
       <key>enforcedSoftwareUpdateMajorOSDeferredInstallDelay</key><integer>90</integer>
-
-      <!-- Optional (set to your taste) -->
-      <key>forceDelayedSoftwareUpdates</key><true/>
-      <key>enforcedSoftwareUpdateMinorOSDeferredInstallDelay</key><integer>30</integer>
-      <key>enforcedSoftwareUpdateNonOSDeferredInstallDelay</key><integer>30</integer>
     </dict>
   </array>
 
@@ -27,7 +21,8 @@
   <key>PayloadVersion</key><integer>1</integer>
   <key>PayloadIdentifier</key><string>org.stayonsequoia.profile</string>
   <key>PayloadUUID</key><string>PROFILE-UUID</string>
-  <key>PayloadDisplayName</key><string>Stay on Sequoia: Update Deferrals</string>
+  <key>PayloadScope</key><string>System</string>
+  <key>PayloadDisplayName</key><string>Defer Major macOS Upgrades for 90 Days</string>
   <key>PayloadOrganization</key><string>StayOnSequoia Community</string>
 </dict>
 </plist>

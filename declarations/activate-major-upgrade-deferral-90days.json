@@ -1,0 +1,10 @@
+{
+  "Type": "com.apple.activation.simple",
+  "Identifier": "org.stayonsequoia.activation.major-upgrade-deferral",
+  "ServerToken": "1",
+  "Payload": {
+    "StandardConfigurations": [
+      "org.stayonsequoia.softwareupdate.major-upgrade-deferral"
+    ]
+  }
+}

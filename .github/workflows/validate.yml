@@ -22,6 +22,12 @@ jobs:
             plutil -lint "$file"
           done
 
+      - name: Validate declarative management JSON
+        run: |
+          for declaration in declarations/*.json; do
+            python3 -m json.tool "$declaration" > /dev/null
+          done
+
       - name: 🧰 Lint shell scripts
         run: |
           echo "Linting shell scripts..."
@@ -32,7 +38,7 @@ jobs:
         run: |
           echo "Generating checksums for installable artifacts..."
           mkdir -p checksums
-          find profiles scripts -type f \( -name "*.sh" -o -name "*.mobileconfig" \) | while read -r file; do
+          find profiles scripts declarations -type f \( -name "*.sh" -o -name "*.mobileconfig" -o -name "*.json" \) | while read -r file; do
             shasum -a 256 "$file" >> checksums/SHA256SUMS.txt
           done
           cat checksums/SHA256SUMS.txt
